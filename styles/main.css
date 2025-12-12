@@ -1,0 +1,118 @@
+/* reset CSS */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.top img
+{
+    max-width: 100%;
+    height: auto;
+}
+
+.logo
+{
+    position: absolute;
+    top: 1%;
+    padding: 10px;
+}
+
+.nav{
+
+  position: fixed;          /* sticks to the corner */
+  top: 20px;               
+  right: 20px;             
+  display: flex;
+  flex-direction: column;   /* stack links vertically */
+  align-items: flex-end;    /* right-align the text */
+  gap: 10px;                /* space between links */
+
+}
+
+
+
+/*reference the following
+
+body{
+    background-color: chartreuse;
+    background-size: 1200px;
+    font-family: "open sans", sans-serif;
+    font-size: 16px;
+    color: blue;
+
+}
+
+h1{padding-bottom: 10px;
+    font-size: 36px;
+    font-weight: normal;    
+}
+
+h1{padding-bottom: 10px;
+    font-size: 34px;    
+    font-weight: normal;
+}
+
+h1{padding-bottom: 10px;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+p{
+    padding-bottom: 10px;
+    line-height: 1.2;
+}
+#container{
+    background-color: lightcyan;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+   
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+#header{
+    background-color: yellowgreen;
+
+}
+
+
+#nav{
+    background-color: goldenrod;
+}
+
+#nav{ padding: 10px;
+}
+
+#nav ul{ 
+    list-style-type: none;
+    display: flex;
+    justify-content: end;
+}
+
+#nav a:link, #nav a:visited { 
+    color: #fff; 
+
+}
+
+
+#sidebar1{
+    background-color: lavender;
+    flex: 1 1 67%; ---> 800 px 
+    padding: 10px;
+}
+
+#main{
+    background-color: cyan;
+    flex: 1 1 33%;
+    padding: 10px;
+
+}
+
+#footer{
+    background-color: violet;
+    flex: 1 0 100%;
+} */ 
